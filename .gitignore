@@ -424,3 +424,38 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# ==========================================
+# Raspberry Pi MCP Server
+# ==========================================
+
+# Environment variables
+.env.*
+!.env.example
+
+# Secrets
+secrets.json
+secrets/
+
+# Local configuration
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Private certificates and keys
+*.p12
+*.pem
+*.key
+
+# Docker local overrides
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# Persistent runtime data
+/data/
+/backups/
+
+# Private deployment configuration
+/deployment.local/
+deploy.local.sh
